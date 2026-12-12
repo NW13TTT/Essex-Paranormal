@@ -1,3 +1,7 @@
 # Wrangler local state
 .wrangler/
 .dev.vars
+
+# Generated book trailer outputs; rebuilt from tracked source fragments by Wrangler
+/public/books/darkness-trailer.mp4
+/media/terrified-investigator/trailer-original.mp4

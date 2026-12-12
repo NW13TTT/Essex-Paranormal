@@ -266,7 +266,8 @@
             <a href="/#about">ABOUT</a>
             <a href="/#experiences">EXPERIENCES</a>
             <a href="/#contact">CONTACT</a>
-        </nav>
+            <a href="/shop/">SHOP &amp; BOOKINGS</a>
+</nav>
 
         <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" type="button">
             <span></span>
@@ -447,7 +448,7 @@
                 id: entry.contentKey,
                 data: entry.content
             }))
-            .filter(event => Boolean(event.id))
+            .filter(event => event.id)
             .sort((a, b) =>
                 String(a.data.date).localeCompare(String(b.data.date))
             );

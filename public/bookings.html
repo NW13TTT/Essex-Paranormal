@@ -452,7 +452,8 @@
             <a href="index.html#about">ABOUT</a>
             <a href="index.html#experiences">EXPERIENCES</a>
             <a href="index.html#contact">CONTACT</a>
-        </nav>
+            <a href="/shop/">SHOP &amp; BOOKINGS</a>
+</nav>
 
         <button class="menu-toggle" aria-label="Open menu">
             <span></span><span></span><span></span>
@@ -1038,6 +1039,7 @@ document.addEventListener('DOMContentLoaded', async () => {
 
     try {
         await loadEvents();
+
 
         if (events.length === 0) {
             setCalendarStatus('No upcoming investigations are currently available to book.');

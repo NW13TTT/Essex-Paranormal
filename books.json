@@ -1,0 +1,39 @@
+[
+  {
+    "slug": "the-darkness-beneath",
+    "status": "published",
+    "featured": true,
+    "series": "The Terrified Investigator",
+    "volume": 1,
+    "volumeLabel": "Book One",
+    "title": "The Darkness Beneath",
+    "subtitle": "The Chislehurst Caves Incident",
+    "author": "Lewis McDiarmid",
+    "genres": ["Supernatural thriller", "Paranormal horror"],
+    "publicationDate": null,
+    "editions": [{"format": "Hardback", "isbn": "9798145185867", "amazonUrl": "https://amzn.eu/d/0eZYsLry"}],
+    "frontCover": "/books/darkness-front.jpeg",
+    "backCover": "/books/darkness-back.jpeg",
+    "frontPreviews": ["/books/darkness-front-360.webp", "/books/darkness-front-720.webp"],
+    "backPreviews": ["/books/darkness-back-360.webp", "/books/darkness-back-720.webp"],
+    "trailer": {"url": "/books/darkness-trailer.mp4", "poster": "/books/darkness-poster.webp", "width": 512, "height": 910},
+    "synopsis": [
+      "A chilling supernatural thriller from the creator of Essex Paranormal.",
+      "In the shadowy depths of Chislehurst Caves, history, myth and something far more unsettling converge. What begins as a return to a place of childhood fascination soon descends into a harrowing journey through forgotten tunnels, ancient ritual and a darkness that refuses to stay buried.",
+      "As the past and present begin to unravel, Lewis McDiarmid finds himself caught in a terrifying chain of events that challenges everything he thought he understood about the caves, their history, and himself.",
+      "Haunting, atmospheric and deeply personal, The Darkness Beneath is the first chapter in The Terrified Investigator series – a collection of dark tales inspired by real places, real history and a lifelong fascination with the unexplained."
+    ],
+    "announcement": {
+      "headline": "IT’S OFFICIAL – I’M A PUBLISHED AUTHOR!",
+      "paragraphs": [
+        "I’m incredibly excited to announce the release of my debut novel, The Terrified Investigator – Book One: The Darkness Beneath.",
+        "Inspired by childhood memories, my passion for the paranormal and the haunting atmosphere of Chislehurst Caves, this story takes you on a terrifying journey into the darkness, where the boundaries between memory, reality and the supernatural begin to disappear.",
+        "Writing this book has been an incredible personal journey, and I’m delighted to announce that the hardback edition is now available on Amazon.",
+        "Thank you to everyone who has supported me along the way.",
+        "The journey has only just begun…"
+      ],
+      "signature": ["Lewis McDiarmid", "Founder of Essex Paranormal & Author"],
+      "hashtags": "#EssexParanormal #TheTerrifiedInvestigator #TheDarknessBeneath #BookRelease #PublishedAuthor #Paranormal #HorrorNovel"
+    }
+  }
+]
