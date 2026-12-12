@@ -1,0 +1,93 @@
+{
+  "beelitz": {
+    "title": "Beelitz-Heilstätten",
+    "photos": [
+      {
+        "src": "/investigations/photos/investigator-at-window-1200.webp",
+        "alt": "A person holding a small camera beside a barred brick window, photographed in black and white"
+      },
+      {
+        "src": "/investigations/photos/red-brick-exterior-1200.webp",
+        "alt": "A red-brick building with tiled roofs and a covered entrance behind bare tree branches"
+      },
+      {
+        "src": "/investigations/photos/arched-windows-1200.webp",
+        "alt": "Bare trees reflected in tall arched windows, photographed from below"
+      },
+      {
+        "src": "/investigations/photos/essex-paranormal-sticker-1200.webp",
+        "alt": "An Essex Paranormal sticker on a metal drainpipe against a brick wall"
+      },
+      {
+        "src": "/investigations/photos/beelitz-heilstaetten-sign-1200.webp",
+        "alt": "A sign reading Beelitz-Heilstätten beneath a cloudy sky"
+      },
+      {
+        "src": "/investigations/photos/weathered-gatepost-1200.webp",
+        "alt": "A weathered iron gatepost in front of a brick building"
+      },
+      {
+        "src": "/investigations/photos/ruined-arched-facade-1200.webp",
+        "alt": "A ruined brick building with an arch and exposed roof timbers behind trees"
+      },
+      {
+        "src": "/investigations/photos/brick-ruin-among-trees-1200.webp",
+        "alt": "A brick building with empty window openings surrounded by dense undergrowth"
+      },
+      {
+        "src": "/investigations/photos/curved-tiled-ceiling-1200.webp",
+        "alt": "A curved tiled ceiling seen through a weathered window frame"
+      },
+      {
+        "src": "/investigations/photos/rounded-brick-facade-1200.webp",
+        "alt": "A rounded brick facade with damaged windows behind a wire fence"
+      },
+      {
+        "src": "/investigations/photos/carved-doorway-1200.webp",
+        "alt": "Carved stonework beside a weathered doorway leading to a dark staircase"
+      },
+      {
+        "src": "/investigations/photos/stairwell-entrance-1200.webp",
+        "alt": "A straight-on view of a peeling doorway framing a staircase and tiled floor"
+      }
+    ]
+  },
+  "grain": {
+    "title": "Grain Battery Tower",
+    "photos": [
+      {
+        "src": "/investigations/grain-battery-01.JPG",
+        "alt": "Grain Battery Tower archive photograph 01"
+      },
+      {
+        "src": "/investigations/grain-battery-03.JPG",
+        "alt": "Grain Battery Tower archive photograph 03"
+      },
+      {
+        "src": "/investigations/grain-battery-06.JPG",
+        "alt": "Grain Battery Tower archive photograph 06"
+      },
+      {
+        "src": "/investigations/grain-battery-10.JPG",
+        "alt": "Grain Battery Tower archive photograph 10"
+      },
+      {
+        "src": "/investigations/grain-battery-17.JPG",
+        "alt": "Grain Battery Tower archive photograph 17"
+      },
+      {
+        "src": "/investigations/grain-battery-24.JPG",
+        "alt": "Grain Battery Tower archive photograph 24"
+      }
+    ]
+  },
+  "ashwell": {
+    "title": "HMP Ashwell",
+    "photos": [
+      {
+        "src": "/hmp-ashwell.PNG",
+        "alt": "Entrance to the former HMP Ashwell prison"
+      }
+    ]
+  }
+}

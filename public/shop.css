@@ -1,0 +1,221 @@
+.shop-page { margin: 0; background: #080a09; color: #f1f4f1; font: 1rem/1.55 system-ui, sans-serif; color-scheme: dark; }
+.shop-shell { width: min(1120px, calc(100% - 2rem)); margin-inline: auto; }
+.shop-header { border-bottom: 1px solid #2b3f32; }
+.shop-header .shop-shell, .shop-header nav, .shop-footer, .shop-actions { display: flex; align-items: center; gap: .85rem 1.4rem; flex-wrap: wrap; }
+.shop-header .shop-shell { padding-block: .65rem; }
+.shop-header img { display: block; object-fit: contain; }
+.shop-page a:not(.button), .shop-footer-link a { color: #b0fab3; }
+.shop-page a:focus-visible, .shop-showcase a:focus-visible { outline: 3px solid #ddffe0; outline-offset: 4px; }
+.shop-skip { position: absolute; transform: translateY(-150%); background: #111; padding: .5rem; z-index: 2; }
+.shop-skip:focus { transform: translateY(0); }
+.shop-hero { margin-block: clamp(1rem, 4vw, 3rem); padding: clamp(1.25rem, 6vw, 5rem); border: 1px solid #43684b; border-radius: 1rem; color: #f1f4f1; background: linear-gradient(100deg, #08110cee 12%, #101811b8 65%, #080a09ab), url('/essex-paranormal-cinematic-background.webp') center / cover; }
+.shop-hero :is(h1,h2) { font-size: clamp(2rem, 7vw, 4.4rem); max-width: 19ch; line-height: 1.04; margin: 0 0 .75rem; text-transform: uppercase; }
+.shop-hero p { max-width: 52ch; }
+.shop-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); gap: 1rem; }
+.shop-card { overflow: hidden; border: 1px solid #37533c; border-radius: 1rem; background: linear-gradient(145deg, #18231c, #0e100f 66%); }
+.shop-card > div { padding: 1.35rem; }
+.shop-card img { display: block; width: 100%; height: 12rem; object-fit: contain; background: #080b09; }
+.shop-card h2 { line-height: 1.15; margin: 0 0 .5rem; }
+.shop-book { margin-block: 1rem 2rem; }
+.shop-button, .shop-page .shop-button { display: inline-flex; min-height: 44px; align-items: center; padding: .2rem .85rem; border: 1px solid #78d988; border-radius: .5rem; background: #122c1b; color: #e1ffe6; text-decoration: none; font-weight: 700; box-shadow: 0 0 16px #74ed8129; }
+.shop-button:hover { background: #22522e; }
+.shop-footer, .shop-footer-link { padding-block: 1rem; }
+
+/* Cinematic shop and premiere */
+.shop-page {
+    --emerald: #a3f4be;
+    --muted: #becac3;
+    --hairline: #7fd5a433;
+    --display: Georgia, "Times New Roman", serif;
+    background: #070c0a;
+}
+.shop-page [hidden] { display: none !important; }
+.shop-page .shop-shell { width: min(1280px, calc(100% - 6rem)); }
+.shop-header {
+    position: sticky; top: 0; z-index: 10;
+    background: #08100deb; backdrop-filter: blur(18px);
+    border-bottom: 1px solid var(--hairline, #37533c);
+}
+.shop-header .shop-nav { justify-content: space-between; padding-block: .24rem; }
+.shop-header img { width: 82px; height: 82px; object-fit: contain; }
+.shop-header a, .shop-mobile-nav summary { text-decoration: none; color: #edf6ef; }
+.shop-header nav a { padding: .65rem .55rem; border-radius: .2rem; }
+.shop-header nav a:is(:hover,[aria-current]) { color: #b2fbcb; background: #8ef4b112; }
+.shop-header .shop-nav-cta { border: 1px solid #91e5af70; padding-inline: 1rem; }
+.shop-mobile-nav { display: none; }
+.shop-kicker { margin: 0 0 .8rem; color: var(--emerald, #a3f4be); font-size: .75rem; font-weight: 750; text-transform: uppercase; letter-spacing: .21em; }
+.cinema-opening { position: relative; isolation: isolate; display: grid; align-items: end; min-height: clamp(570px, 76svh, 850px); overflow: hidden; border-bottom: 1px solid var(--hairline); }
+.cinema-opening::before, .cinema-opening::after { content: ""; position: absolute; inset: 0; z-index: -2; }
+.cinema-opening::before { background: #081813 url('/essex-paranormal-cinematic-background.webp') center 46% / cover; filter: saturate(.58) hue-rotate(30deg); }
+.cinema-opening::after { z-index: -1; background: linear-gradient(90deg,#050b09 0%,#060d0bdd 26%,#07120e21 77%), linear-gradient(0deg,#070c0a 1%,transparent 50%,#060c09aa 100%); }
+.cinema-mist { position: absolute; inset: 24% -16% 0; z-index: -1; pointer-events: none; background: radial-gradient(ellipse at 70% 75%,#77b79b57,transparent 32%),radial-gradient(ellipse at 30% 44%,#71a68826,transparent 40%); filter: blur(32px); mix-blend-mode: screen; animation: shop-mist 20s ease-in-out infinite alternate; }
+.cinema-opening-copy { padding-block: 4rem 5.5rem; animation: shop-rise 1s ease-out both; }
+.cinema-opening h1, .cinema-book h2, .cinema-investigations h2, .cinema-event h3, .cinema-story h2, .cinema-dedicated-title {
+    margin: 0; font-family: var(--display, Georgia, serif); font-weight: 400; letter-spacing: -.055em; line-height: .94; text-wrap: balance;
+}
+.cinema-opening h1 { font-size: clamp(5rem, 11.8vw, 12rem); text-shadow: 0 15px 80px #0009; }
+.cinema-opening em, .cinema-book em { font-weight: 400; color: #d1f5dc; }
+.shop-lede { color: #dce9df; max-width: 31rem; font-size: clamp(1rem, 2vw, 1.2rem); margin: 1.5rem 0 1.6rem; }
+.shop-actions { gap: .65rem; }
+.shop-page .shop-button {
+    gap: 1rem; justify-content: center; padding: .7rem 1rem; min-height: 48px; border-radius: .2rem;
+    border-color: #a5f5bd; background: #b5f6ca; color: #071e11;
+    box-shadow: 0 4px 24px #7cf6a326; font-size: .88rem;
+    transition: background .2s, box-shadow .2s, color .2s;
+}
+.shop-page .shop-button:hover { background: #dafce5; box-shadow: 0 4px 28px #7cf6a35c; }
+.shop-page .shop-button-quiet { background: #0b1916c9; color: #ebf8ef; border-color: #93dfae80; }
+.shop-page .shop-button-quiet:hover { background: #193d29; }
+.shop-text-link { text-underline-offset: .25em; text-decoration-color: #8ff6b465; font-weight: 700; }
+.shop-text-link:hover { text-decoration-color: currentColor; }
+.cinema-investigations { padding-block: clamp(3.3rem, 7vw, 7rem); }
+.shop-section-heading { display: flex; align-items: end; justify-content: space-between; gap: 1rem; margin-bottom: 1.85rem; }
+.cinema-investigations h2, .cinema-story h2 { font-size: clamp(2.8rem, 5.8vw, 6rem); }
+.cinema-event { display: grid; grid-template-columns: minmax(0,1.15fr) minmax(0,.85fr); align-items: center; gap: clamp(1.2rem,5vw,5rem); padding: clamp(1.2rem,5vw,4rem); background: radial-gradient(ellipse at 100% 0%,#18463478,transparent 65%), linear-gradient(130deg,#101e19,#080f0c); border: 1px solid var(--hairline); }
+.cinema-event h3 { font-size: clamp(3rem,6vw,7rem); }
+.cinema-event-copy > p:not(.shop-status) { max-width: 47ch; color: var(--muted); }
+.shop-status { display: inline-flex; align-items: center; gap: .6rem; margin: 0 0 1.1rem; padding: .36rem .7rem; border: 1px solid #9eeabb47; color: #cef9db; font-weight: 650; font-size: .8rem; }
+.shop-status::before { content: ""; width: .42rem; height: .42rem; background: #a5f5bd; border-radius: 100%; }
+.shop-event-meta { font-weight: 700; }
+.shop-countdown { margin-block: 1.25rem; }
+.shop-countdown .release-clock { display: flex; flex-wrap: wrap; gap: .45rem; }
+.shop-countdown span { display: grid; min-width: 3.1rem; padding: .35rem .3rem; text-align: center; background: #070f0ccc; color: #c8dbcf; font-size: .68rem; font-variant-numeric: tabular-nums; }
+.shop-countdown strong { color: #e4f7eb; font: 1.45rem var(--display); }
+.cinema-poster { display: block; position: relative; justify-self: center; width: min(100%, 390px); transition: transform .25s; }
+.cinema-poster:hover { transform: translateY(-4px); }
+.cinema-poster img { display: block; width: 100%; height: auto; box-shadow: 0 20px 60px #0008; }
+.cinema-poster span { position: absolute; inset: auto .5rem .5rem auto; padding: .4rem .6rem; background: #0a110ee8; font-size: .72rem; }
+.cinema-book { isolation: isolate; position: relative; overflow: hidden; border-block: 1px solid #6fa9bd44; background: #091318; }
+.cinema-book::before { content: ""; position: absolute; z-index: -1; inset: 0; background: linear-gradient(90deg,#0a1719ac,#0a151be8 58%,#07110fcf),url('/books/darkness-poster.webp') center 40% / cover; }
+.cinema-book-stage { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1fr); gap: clamp(1.4rem,6vw,6rem); align-items: center; padding-block: clamp(3.4rem,8vw,8rem); }
+.cinema-book-art { display: grid; grid-template-columns: 1.2fr .8fr; align-items: center; padding: 1rem .5rem; perspective: 1000px; }
+.cinema-book-art a { display: block; transition: transform .3s; }
+.cinema-book-art img { display: block; width: 100%; height: auto; box-shadow: 8px 12px 38px #000b; }
+.cinema-book-front { transform: rotateY(12deg) rotate(-6deg); z-index: 1; }
+.cinema-book-back { transform: rotateY(-12deg) rotate(8deg); }
+.cinema-book-art a:hover { transform: translateY(-6px); }
+.cinema-book h2 { font-size: clamp(3.4rem,7.5vw,8.7rem); }
+.cinema-book-series { text-transform: uppercase; font-size: .83rem; letter-spacing: .12em; }
+.cinema-book-series span { display: inline-block; color: #b9cddd; margin-left: .4rem; }
+.cinema-book-subtitle { color: #c8e1e4; font: clamp(1.15rem,2.3vw,1.6rem) var(--display); margin-bottom: .2rem; }
+.cinema-book-copy .shop-actions { margin-block: 1.3rem 1rem; }
+.cinema-editorial { display: grid; grid-template-columns: 1.05fr .95fr; gap: 1rem; padding-block: clamp(3.3rem,7vw,7rem); }
+.cinema-story { min-height: 345px; display: grid; align-items: end; position: relative; isolation: isolate; overflow: hidden; padding: clamp(1rem,4vw,3rem); border: 1px solid var(--hairline); background: #111a17; }
+.cinema-story::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(0deg,#080d0bf7,#080d0b4f), var(--story-image) center / cover; transition: transform .45s; }
+.cinema-story:hover::before { transform: scale(1.035); }
+.cinema-story h2 { font-size: clamp(2.45rem,4.5vw,4.7rem); }
+.cinema-story p:not(.shop-kicker) { max-width: 42ch; color: var(--muted); }
+.cinema-road { --story-image: url('/investigations/photos/grain-battery-preview.webp'); }
+.cinema-special { --story-image: url('/events/parameet-2027/poster-960.webp'); }
+.cinema-merch { --story-image: radial-gradient(ellipse at 18% 65%,#36634f,#080e0b 60%); grid-column: 1/-1; min-height: 245px; grid-template-columns: minmax(120px,.35fr) 1fr; align-items: center; gap: 1.25rem; }
+.cinema-merch img { width: min(100%, 240px); height: auto; justify-self: center; filter: drop-shadow(0 0 28px #5ebd9355); }
+.shop-footer { border-top: 1px solid var(--hairline); padding-block: 1.4rem; }
+.cinema-dedicated-title { font-size: clamp(3rem,7vw,7rem); margin-block: 3rem 1rem; }
+.shop-page .author-collection { margin-block: 1.5rem 4rem; }
+.shop-page .author-stage { background: linear-gradient(100deg,#0b151df0,#0a181ac0),url('/books/darkness-poster.webp') center 35% / cover; border-color: #7acfb344; }
+.shop-page .author-buy { color: #071e11; }
+.shop-event-page { background: radial-gradient(ellipse at 84% 3%,#173a2a 0,transparent 55%),#080e0c; }
+.shop-event-page .release-nav { background: #091310dc; border-bottom: 1px solid #72af9250; backdrop-filter: blur(16px); }
+.shop-event-page .release-nav a { text-decoration: none; }
+.shop-event-page .release-hero, .shop-event-page .release-letter { box-shadow: 0 25px 70px #0005; border-color: #76c49d50; }
+.shop-event-page .release-action { box-shadow: 0 6px 24px #71e99b24; }
+@keyframes shop-mist { to { transform: translate3d(9%,-6%,0) scale(1.15); } }
+@keyframes shop-rise { from { opacity: .2; transform: translateY(16px); } }
+@media (max-width: 780px) {
+    .shop-page .shop-shell { width: calc(100% - 2rem); }
+    .shop-header .shop-desktop-nav { display: none; }
+    .shop-mobile-nav { display: block; }
+    .shop-mobile-nav summary { cursor: pointer; list-style: none; min-height: 44px; display: grid; place-items: center; padding-inline: 1rem; background: #12271e; border: 1px solid #76cc9b70; }
+    .shop-mobile-nav summary::-webkit-details-marker { display: none; }
+    .shop-mobile-nav nav { position: absolute; inset: 100% 0 auto; display: grid; gap: 0; padding: .6rem 1rem 1rem; background: #08130ffb; border-bottom: 1px solid #78c49d80; }
+    .shop-mobile-nav nav a { padding: .75rem; }
+    .shop-header img { width: 64px; height: 64px; }
+    .cinema-opening { min-height: clamp(500px,73svh,660px); }
+    .cinema-opening::before { background-position: 60% 40%; }
+    .cinema-opening::after { background: linear-gradient(0deg,#070c0a 0%,#070c0ae0 24%,#06130f22 80%); }
+    .cinema-opening-copy { padding-block: 3rem 2rem; }
+    .cinema-opening h1 { font-size: clamp(3.75rem,15vw,7rem); }
+    .cinema-opening .shop-button, .cinema-book .shop-button { width: 100%; justify-content: space-between; }
+    .shop-section-heading { align-items: start; flex-direction: column; }
+    .cinema-event, .cinema-book-stage, .cinema-editorial { grid-template-columns: 1fr; }
+    .cinema-event .cinema-poster { order: -1; width: min(100%, 270px); }
+    .cinema-book-stage { gap: .5rem; }
+    .cinema-book-art { grid-row: 2; width: min(100%,360px); justify-self: center; padding: 1.4rem 1rem .25rem; }
+    .cinema-story { min-height: 275px; }
+    .cinema-merch { grid-template-columns: minmax(68px,.3fr) 1fr; min-height: 200px; gap: .6rem; }
+    .cinema-merch .shop-kicker { letter-spacing: .13em; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .shop-page *, .shop-page *::before, .shop-page *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}
+.cinema-event:not([hidden]) + [data-shop-no-feature] { display: none; }
+.shop-page .cinema-trailer { margin-block: -1rem 2rem; }
+.cinema-trailer summary { min-height: 48px; width: fit-content; cursor: pointer; color: #c7fada; padding: .65rem 1rem; border: 1px solid #8ce8bb70; background: #0c211b; }
+.cinema-trailer video { display: block; width: min(100%, 360px); height: auto; margin-top: 1rem; background: #050a08; }
+.shop-icon { display: inline-block; width: .85rem; height: .85rem; flex: 0 0 .85rem; vertical-align: -.08em; }
+.shop-header .shop-brand img { transform: scale(1.13); }
+
+/* The shop uses the main site's type, navigation, buttons and colour tokens. */
+.shop-page {
+    --emerald: var(--orange);
+    --muted: var(--white-soft);
+    --hairline: var(--border-orange);
+    --display: "Barlow Condensed", "Arial Narrow", sans-serif;
+    background: var(--black);
+    color: var(--white);
+    font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+}
+.shop-page main { padding-top: var(--header-height); }
+.shop-page a:not(.button) { color: inherit; }
+.shop-page .shop-text-link { color: var(--orange-bright); text-decoration-color: var(--border-orange); }
+.shop-page .shop-skip { z-index: 1100; }
+.shop-shell.cinema-opening-copy { width: min(var(--max-width), calc(100% - 6rem)); }
+.cinema-opening { min-height: clamp(510px, 75svh, 780px); }
+.cinema-opening::before { filter: none; }
+.cinema-opening::after { background: linear-gradient(90deg,#050608 0%,#050608db 27%,#05060822 79%),linear-gradient(0deg,#050608 0%,transparent 60%); }
+.cinema-mist { opacity: .6; }
+.cinema-opening h1, .cinema-investigations h2, .cinema-event h3, .cinema-story h2, .cinema-dedicated-title, .shop-hero h2 {
+    font-family: var(--display, "Barlow Condensed", "Arial Narrow", sans-serif);
+    font-weight: 800;
+    letter-spacing: -.025em;
+    text-transform: uppercase;
+}
+.cinema-opening h1 { font-size: clamp(5.3rem, 13vw, 12rem); }
+.cinema-opening h1 span { display: block; color: var(--orange); }
+.cinema-event, .cinema-story { background-color: var(--black-soft); border-color: var(--border); border-radius: 1rem; }
+.cinema-event { background: radial-gradient(ellipse at 100% 0%,var(--orange-soft),transparent 60%),var(--black-soft); }
+.shop-status { background: var(--orange-soft); border-color: var(--border-orange); color: var(--orange-bright); border-radius: 999px; }
+.shop-status::before { background: var(--orange); }
+.shop-countdown span { background: var(--black-soft); border: 1px solid var(--border); border-radius: .45rem; }
+.shop-countdown strong { color: var(--orange-bright); font-weight: 800; }
+.cinema-book { border-color: var(--border); background: #050a10; }
+.cinema-book h2, .cinema-book-subtitle { font-family: Georgia, serif; }
+.cinema-book h2 em { color: #eff4f8; }
+.cinema-book-copy .shop-kicker { color: #adff62; }
+.cinema-trailer summary { background: var(--black-soft); color: var(--orange-bright); border-color: var(--border-orange); border-radius: .45rem; }
+.shop-showcase .shop-hero { border-color: var(--border-orange); border-radius: 1rem; background: linear-gradient(90deg,#050608ee,#05060868), url('/essex-paranormal-cinematic-background.webp') center / cover; }
+.shop-page .site-footer a { color: inherit; }
+@media (max-width: 780px) {
+    .shop-shell.cinema-opening-copy { width: calc(100% - 2rem); }
+    .cinema-opening { min-height: clamp(480px, 67svh, 610px); }
+    .cinema-opening h1 { font-size: clamp(3.75rem, 16vw, 7rem); }
+    .cinema-opening::after { background: linear-gradient(0deg,#050608 0%,#050608dc 26%,#05060822 85%); }
+    .cinema-opening .button, .cinema-book .button { width: 100%; }
+}
+.shop-page {
+    --orange: #c0ff4f;
+    --orange-bright: #d5ff82;
+    --orange-soft: rgba(192,255,79,.14);
+    --border-orange: rgba(192,255,79,.34);
+}
+.shop-page .site-header { position: relative; z-index: 9000; }
+.shop-page main { padding-top: 0; }
+.shop-page .brand-logo-crop { display: block; width: 78px; height: 58px; overflow: hidden; background: transparent; }
+.shop-page .brand-logo { display: block; width: 100%; height: 100%; object-fit: contain; }
+.shop-page .button-primary { background: var(--orange); border-color: var(--orange); color: var(--black); }
+.shop-page .button-primary:hover { background: var(--orange-bright); border-color: var(--orange-bright); color: var(--black); }
+.shop-page .button-secondary { border-color: rgba(192,255,79,.55); color: #fff; }
+.shop-page .button-secondary:hover { border-color: var(--orange); color: var(--orange); }
+@media (max-width: 900px) {
+    .shop-page .brand-logo-crop { width: 64px; height: 48px; }
+}

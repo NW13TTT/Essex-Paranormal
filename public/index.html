@@ -456,6 +456,49 @@
             margin-top: 24px;
         }
 
+        .archive-preview {
+            max-width: 630px;
+            margin-top: 22px;
+        }
+
+        .archive-preview [hidden] { display: none; }
+
+        .archive-preview-slide {
+            display: grid;
+            grid-template-columns: clamp(94px, 28%, 166px) minmax(0, 1fr);
+            align-items: center;
+            gap: clamp(12px, 2vw, 20px);
+            padding: 10px;
+            background: rgba(0,0,0,.22);
+            border: 1px solid rgba(192,255,79,.18);
+        }
+
+        .archive-preview-slide img {
+            display: block;
+            width: 100%;
+            height: auto;
+            aspect-ratio: 4 / 3;
+            object-fit: cover;
+        }
+
+        .archive-preview-copy { min-width: 0; overflow-wrap: anywhere; }
+        .archive-preview-copy :is(h3, h4) { margin: 0 0 .3rem; color: var(--ep-white); }
+        .archive-coming-soon .archive-preview-copy p, .gallery-content .archive-preview-copy p { margin: 0; font-size: .9rem; line-height: 1.45; }
+        .archive-preview-controls { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 9px; }
+        .archive-preview-controls button {
+            min-height: 44px;
+            min-width: 44px;
+            padding: 0 .6rem;
+            border: 1px solid rgba(192,255,79,.24);
+            background: transparent;
+            color: var(--ep-white);
+            font: inherit;
+            font-size: .8rem;
+            cursor: pointer;
+        }
+        .archive-preview-controls button:hover { border-color: #c0ff4f; }
+        .archive-preview-controls button:focus-visible { outline: 2px solid #c0ff4f; outline-offset: 2px; }
+
         /* GALLERY */
 
         .gallery-content {
@@ -463,6 +506,11 @@
             border: 1px solid rgba(192,255,79,.18);
             background: linear-gradient(135deg, rgba(192,255,79,.035), rgba(255,255,255,.012));
         }
+
+        .gallery-archive-link { margin-top: 20px; }
+        .archive-preview-position { align-self: center; padding-inline: .35rem; font-size: .8rem; color: var(--ep-muted); }
+        .archive-preview-copy h3 a { color: inherit; text-underline-offset: .22em; }
+        .archive-preview-copy h3 a:hover { color: #c0ff4f; }
 
         .gallery-content p {
             max-width: 850px;
@@ -1038,6 +1086,23 @@
     <link rel="stylesheet" href="/investigations/announcement.css">
     <script src="/investigations/announcement.js" defer></script>
     <link rel="stylesheet" href="/events/parameet-2027/parameet.css">
+<!-- BEGIN AUTHOR HEAD -->
+<link rel="stylesheet" href="/books/author.css">
+<script src="/books/author.js" defer></script>
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://essexparanormal.com/">
+<meta property="og:title" content="The Darkness Beneath by Lewis McDiarmid | Essex Paranormal">
+<meta property="og:description" content="Discover The Terrified Investigator: The Darkness Beneath, the debut supernatural thriller by Lewis McDiarmid.">
+<meta property="og:image" content="https://essexparanormal.com/books/darkness-front.jpeg">
+<meta property="og:image:alt" content="The Darkness Beneath front cover">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The Darkness Beneath by Lewis McDiarmid | Essex Paranormal">
+<meta name="twitter:description" content="Discover The Terrified Investigator: The Darkness Beneath, the debut supernatural thriller by Lewis McDiarmid.">
+<meta name="twitter:image" content="https://essexparanormal.com/books/darkness-front.jpeg">
+<meta name="twitter:image:alt" content="The Darkness Beneath front cover">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Book", "@id": "https://essexparanormal.com/#the-darkness-beneath", "url": "https://essexparanormal.com/#the-darkness-beneath", "name": "The Darkness Beneath", "alternativeHeadline": "The Chislehurst Caves Incident", "author": {"@id": "https://essexparanormal.com/#about"}, "genre": ["Supernatural thriller", "Paranormal horror"], "description": "A chilling supernatural thriller from the creator of Essex Paranormal. In the shadowy depths of Chislehurst Caves, history, myth and something far more unsettling converge. What begins as a return to a place of childhood fascination soon descends into a harrowing journey through forgotten tunnels, ancient ritual and a darkness that refuses to stay buried. As the past and present begin to unravel, Lewis McDiarmid finds himself caught in a terrifying chain of events that challenges everything he thought he understood about the caves, their history, and himself. Haunting, atmospheric and deeply personal, The Darkness Beneath is the first chapter in The Terrified Investigator series – a collection of dark tales inspired by real places, real history and a lifelong fascination with the unexplained.", "image": "https://essexparanormal.com/books/darkness-front.jpeg", "isPartOf": {"@type": "BookSeries", "name": "The Terrified Investigator"}, "position": 1, "workExample": [{"@type": "Book", "isbn": "9798145185867", "bookFormat": "https://schema.org/Hardcover", "sameAs": "https://amzn.eu/d/0eZYsLry"}]}, {"@type": "Person", "@id": "https://essexparanormal.com/#about", "name": "Lewis McDiarmid", "jobTitle": "Author and founder of Essex Paranormal"}]}</script>
+<!-- END AUTHOR HEAD -->
+<link rel="stylesheet" href="/shop.css">
 </head>
 
 <body>
@@ -1091,7 +1156,8 @@
                 <a href="#gallery">GALLERY</a>
                 <a href="#community">JOIN US / FORUM</a>
                 <a href="#contact">CONTACT</a>
-            </nav>
+                <a href="/shop/">SHOP &amp; BOOKINGS</a>
+</nav>
 
             <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="main-navigation">
                 <span></span>
@@ -1182,6 +1248,17 @@
                 </a>
             </section>
         </div>
+<!-- BEGIN AUTHOR PROMO -->
+<section class="author-premiere author-promo" aria-labelledby="author-promo-title">
+    <a class="author-promo-cover" href="/#book-collection"><picture><source type="image/webp" srcset="/books/darkness-front-360.webp 360w, /books/darkness-front-720.webp 720w" sizes="(max-width: 480px) 72vw, 350px"><img src="/books/darkness-front.jpeg" width="1290" height="1918" alt="The Darkness Beneath — front cover" loading="lazy" decoding="async"></picture></a>
+    <div>
+        <p class="author-kicker">Book One · The Darkness Beneath</p>
+        <h2 id="author-promo-title">From paranormal investigator to published author</h2>
+        <p>Lewis McDiarmid takes readers into Chislehurst Caves in The Darkness Beneath, the first supernatural thriller in The Terrified Investigator series.</p>
+        <div class="author-actions"><a class="author-secondary" href="/#book-collection">Discover the Book</a><a class="author-buy" href="https://amzn.eu/d/0eZYsLry" rel="external">Buy on Amazon</a></div>
+    </div>
+</section>
+<!-- END AUTHOR PROMO -->
         <section id="upcoming-events" class="section upcoming-events-section">
             <div class="container">
                 <div class="section-heading">
@@ -1214,21 +1291,6 @@
                         </div>
                     </article>
 
-                    <a class="upcoming-event-poster" data-event-sort="2027-02-27" href="/bookings?event_id=event-20270227-investigation">
-                        <img
-                            src="/moira-furnace-1120.webp"
-                            srcset="/moira-furnace-640.webp 640w, /moira-furnace-1120.webp 1120w, /moira-furnace-1672.webp 1672w"
-                            sizes="(max-width: 1000px) calc(100vw - 40px), 960px"
-                            width="1672" height="941" loading="lazy" decoding="async"
-                            alt="Moira Furnace at night, with red-lit brick arches, mist and a full moon">
-                        <div class="upcoming-event-poster-caption">
-                            <strong>Moira Furnace</strong>
-                            <time datetime="2027-02-27">Saturday, 27 February 2027</time>
-                            <div>Overnight public paranormal investigation</div>
-                            <span>Book this investigation →</span>
-                        </div>
-                    </a>
-
                     <article class="investigation-release parameet release-listing" data-investigation-date="2027-06-25T09:00:00+01:00" data-archive-after="2027-06-27T18:00:00+01:00"
                         data-listing="upcoming" data-event-sort="2027-06-25" hidden>
                         <p class="release-status">Upcoming convention 2027</p>
@@ -1244,10 +1306,82 @@
             </div>
         </section>
 
-        <!-- MEET LEWIS -->
+        <section id="official-shop" class="section shop-showcase" aria-labelledby="official-shop-title">
+<div class="container"><div class="shop-hero"><p class="eyebrow">Shop &amp; Bookings</p><h2 id="official-shop-title">The Official Essex Paranormal Shop</h2>
+<p>Explore our upcoming paranormal investigations, exclusive events, official merchandise, published books and unforgettable road trips.</p>
+<a class="button button-primary" href="/shop/">Explore Shop &amp; Bookings</a></div></div>
+</section>
+<!-- MEET LEWIS -->
 
         <section id="about" class="section profile-section">
             <div class="container">
+<!-- BEGIN AUTHOR COLLECTION -->
+
+<section class="author-premiere author-collection" id="book-collection" aria-labelledby="author-collection-title">
+    <h2 id="author-collection-title">The Terrified Investigator — Book Collection</h2>
+    <article class="author-book" id="the-darkness-beneath" aria-labelledby="the-darkness-beneath-title">
+    <div class="author-stage">
+        <div class="author-opening">
+            <p class="author-series">The Terrified Investigator</p>
+            <h3 id="the-darkness-beneath-title"><span>Book One —</span> The Darkness Beneath</h3>
+            <p class="author-subtitle">The Chislehurst Caves Incident</p>
+            <p class="author-tagline">The journey has only just begun…</p>
+            <p>By Lewis McDiarmid · Supernatural thriller · Paranormal horror</p>
+            <p class="author-edition">Hardback · ISBN 9798145185867</p>
+            <div class="author-actions"><a class="author-buy" href="https://amzn.eu/d/0eZYsLry" rel="external">Buy The Darkness Beneath on Amazon</a></div>
+            <a class="author-jump" href="#the-darkness-beneath-synopsis">Read the official synopsis</a>
+        </div>
+        <figure class="author-display" data-book-display>
+            <div class="author-perspective">
+                <div class="author-volume">
+                    <a class="author-face author-front" href="/books/darkness-front.jpeg" aria-label="Enlarge front cover"><picture><source type="image/webp" srcset="/books/darkness-front-360.webp 360w, /books/darkness-front-720.webp 720w" sizes="(max-width: 480px) 72vw, 350px"><img src="/books/darkness-front.jpeg" width="1290" height="1918" alt="The Darkness Beneath — front cover" loading="lazy" decoding="async"></picture></a>
+                    <a class="author-face author-back" href="/books/darkness-back.jpeg" aria-label="Enlarge back cover"><picture><source type="image/webp" srcset="/books/darkness-back-360.webp 360w, /books/darkness-back-720.webp 720w" sizes="(max-width: 480px) 72vw, 350px"><img src="/books/darkness-back.jpeg" width="1290" height="1918" alt="The Darkness Beneath — back cover" loading="lazy" decoding="async"></picture></a>
+                </div>
+            </div>
+            <figcaption class="author-cover-controls">
+                <button type="button" data-book-face="front" aria-pressed="true" hidden>Front cover</button>
+                <button type="button" data-book-face="back" aria-pressed="false" hidden>Back cover</button>
+                <a href="/books/darkness-front.jpeg" data-book-enlarge>Enlarge front cover</a>
+                <a href="/books/darkness-back.jpeg" data-book-back-fallback>Enlarge back cover</a>
+            </figcaption>
+            <dialog class="author-cover-dialog" aria-label="Enlarged book cover">
+                <form method="dialog"><button type="submit" autofocus>Close cover</button></form>
+                <img width="1290" height="1918" alt="">
+            </dialog>
+        </figure>
+    </div>
+    <section class="author-trailer" aria-labelledby="the-darkness-beneath-trailer">
+    <div><p class="author-kicker">The Terrified Investigator</p><h4 id="the-darkness-beneath-trailer">Official book trailer</h4><p>Follow Essex Paranormal through blue-lit cave passages before the trailer reveals the cover of <em>The Darkness Beneath</em>.</p></div>
+    <video controls playsinline preload="none" poster="/books/darkness-poster.webp" width="512" height="910" aria-label="The Darkness Beneath official book trailer">
+        <source src="/books/darkness-trailer.mp4" type="video/mp4">
+        <a href="/books/darkness-trailer.mp4">Open the book trailer</a>
+    </video>
+</section>
+    <section class="author-editorial" aria-labelledby="the-darkness-beneath-synopsis">
+        <h4 id="the-darkness-beneath-synopsis">Official novel synopsis</h4>
+        <p>A chilling supernatural thriller from the creator of Essex Paranormal.</p>
+<p>In the shadowy depths of Chislehurst Caves, history, myth and something far more unsettling converge. What begins as a return to a place of childhood fascination soon descends into a harrowing journey through forgotten tunnels, ancient ritual and a darkness that refuses to stay buried.</p>
+<p>As the past and present begin to unravel, Lewis McDiarmid finds himself caught in a terrifying chain of events that challenges everything he thought he understood about the caves, their history, and himself.</p>
+<p>Haunting, atmospheric and deeply personal, The Darkness Beneath is the first chapter in The Terrified Investigator series – a collection of dark tales inspired by real places, real history and a lifelong fascination with the unexplained.</p>
+
+    </section>
+    <section class="author-editorial author-letter" aria-labelledby="the-darkness-beneath-announcement">
+    <p class="author-kicker">A note from Lewis McDiarmid</p>
+    <h4 id="the-darkness-beneath-announcement">IT’S OFFICIAL – I’M A PUBLISHED AUTHOR!</h4>
+    <p>I’m incredibly excited to announce the release of my debut novel, The Terrified Investigator – Book One: The Darkness Beneath.</p>
+<p>Inspired by childhood memories, my passion for the paranormal and the haunting atmosphere of Chislehurst Caves, this story takes you on a terrifying journey into the darkness, where the boundaries between memory, reality and the supernatural begin to disappear.</p>
+<p>Writing this book has been an incredible personal journey, and I’m delighted to announce that the hardback edition is now available on Amazon.</p>
+<p>Thank you to everyone who has supported me along the way.</p>
+<p>The journey has only just begun…</p>
+
+    <p class="author-signature">Lewis McDiarmid<br>Founder of Essex Paranormal &amp; Author</p>
+    <p class="author-tags">#EssexParanormal #TheTerrifiedInvestigator #TheDarknessBeneath #BookRelease #PublishedAuthor #Paranormal #HorrorNovel</p>
+    <div class="author-actions"><a class="author-buy" href="https://amzn.eu/d/0eZYsLry" rel="external">Buy The Darkness Beneath on Amazon</a></div>
+</section>
+</article>
+
+</section>
+<!-- END AUTHOR COLLECTION -->
                 <div class="profile-layout">
                     <div class="profile-copy">
                         <p class="eyebrow">MEET LEWIS</p>
@@ -1259,6 +1393,11 @@
 
                         <p class="role">OWNER &amp; LEAD INVESTIGATOR, ESSEX PARANORMAL</p>
 
+<!-- BEGIN AUTHOR ROLES -->
+
+<p class="author-profile-roles">Founder of Essex Paranormal · The UK’s Most Terrified Investigator · Published author</p>
+<a class="author-jump author-profile-link" href="#book-collection">Explore the book collection</a>
+<!-- END AUTHOR ROLES -->
                         <div class="bio-content">
                             <p>
                                 My name is Lewis McDiarmid, and I am the owner
@@ -1611,16 +1750,48 @@
                     <span class="eyebrow">INVESTIGATION ARCHIVE</span>
                     <h3>BROWSE THE CASE FILES.</h3>
 
-                    <p>
-                        Browse the Essex Paranormal investigation
-                        archive, including published case files,
-                        investigation reports and future
-                        investigations as they are added.
-                    </p>
+                    <div class="archive-preview" id="archive-peek" data-archive-preview role="group" aria-label="Investigation photo previews">
+                        <div class="archive-preview-slides" aria-live="off">
+                            <article class="archive-preview-slide">
+                                <img src="/investigations/photos/rounded-brick-facade-480.webp"
+                                    width="480" height="360" loading="lazy" decoding="async"
+                                    alt="A rounded brick facade with damaged windows behind a fence">
+                                <div class="archive-preview-copy">
+                                    <h4>Beelitz-Heilstätten</h4>
+                                    <p>What remains of a hospital that lived through two world wars?</p>
+                                </div>
+                            </article>
+                            <article class="archive-preview-slide" hidden>
+                                <img src="/investigations/photos/grain-battery-preview.webp"
+                                    width="480" height="360" loading="lazy" decoding="async"
+                                    alt="Grain Battery Tower sea fort">
+                                <div class="archive-preview-copy">
+                                    <h4>Grain Battery Tower</h4>
+                                    <p>Explore the remains of a sea fort off the Kent coast.</p>
+                                </div>
+                            </article>
+                            <article class="archive-preview-slide" hidden>
+                                <img src="/investigations/photos/hmp-ashwell-preview.webp"
+                                    width="480" height="360" loading="lazy" decoding="async"
+                                    alt="The former HMP Ashwell prison entrance">
+                                <div class="archive-preview-copy">
+                                    <h4>HMP Ashwell</h4>
+                                    <p>Take a closer look at the former Rutland prison.</p>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="archive-preview-controls" hidden>
+                            <button type="button" data-archive-prev aria-label="Previous investigation preview">←</button>
+                            <button type="button" data-archive-next aria-label="Next investigation preview">→</button>
+                            <button type="button" data-archive-play>Pause slideshow</button>
+                        </div>
+                    </div>
 
                     <a href="/investigations/" class="button button-secondary">
-                        VIEW INVESTIGATION ARCHIVE
-                        <span>→</span>
+                        See more investigations <span aria-hidden="true">→</span>
+                    </a>
+                    <a href="/media-archive/" class="button button-secondary">
+                        Explore the Media Archive <span aria-hidden="true">→</span>
                     </a>
                 </div>
             </div>
@@ -1681,12 +1852,204 @@
 
                 <div class="gallery-content">
                     <div id="public-media" class="published-media-grid" aria-live="polite"></div>
-                    <p>
-                        Explore photographs, videos and media from
-                        Essex Paranormal investigations. New material
-                        can be added here as investigations are
-                        completed and evidence is reviewed.
-                    </p>
+                    <div class="archive-preview" data-archive-preview role="group" aria-label="Media Archive previews">
+                        <div class="archive-preview-slides" aria-live="off">
+                            <article class="archive-preview-slide">
+                                <img src="/investigations/photos/investigator-at-window-480.webp" width="480" height="360"
+                                    loading="lazy" decoding="async" alt="A person holding a small camera beside a barred brick window, photographed in black and white">
+                                <div class="archive-preview-copy">
+                                    <h3><a href="/media-archive/#photographs">Beelitz-Heilstätten</a></h3>
+                                    <p>Photograph 1 of 12</p>
+                                </div>
+                            </article>
+                            <article class="archive-preview-slide" hidden>
+                                <img src="/media-archive/guildhall-poster.webp" width="480" height="360"
+                                    loading="lazy" decoding="async" alt="Still from the Guildhall promotional film">
+                                <div class="archive-preview-copy">
+                                    <h3><a href="/media-archive/#films">The Guildhall, Thaxted</a></h3>
+                                    <p>Watch the location film</p>
+                                </div>
+                            </article>
+                            <article class="archive-preview-slide" hidden>
+                                <img src="/investigations/photos/grain-battery-preview.webp" width="480" height="360"
+                                    loading="lazy" decoding="async" alt="Grain Battery Tower archive photograph 01">
+                                <div class="archive-preview-copy">
+                                    <h3><a href="/media-archive/#photographs">Grain Battery Tower</a></h3>
+                                    <p>Photograph 1 of 6</p>
+                                </div>
+                            </article>
+                            <article class="archive-preview-slide" hidden>
+                                <img src="/investigations/project-biggin/artwork-768.webp" width="480" height="360"
+                                    loading="lazy" decoding="async" alt="Original Project Biggin artwork">
+                                <div class="archive-preview-copy">
+                                    <h3><a href="/media-archive/#records">Project Biggin</a></h3>
+                                    <p>Read the archived announcement</p>
+                                </div>
+                            </article>
+                            <article class="archive-preview-slide" hidden>
+                                <img src="/investigations/photos/hmp-ashwell-preview.webp" width="480" height="360"
+                                    loading="lazy" decoding="async" alt="Entrance to the former HMP Ashwell prison">
+                                <div class="archive-preview-copy">
+                                    <h3><a href="/media-archive/#photographs">HMP Ashwell</a></h3>
+                                    <p>Location photograph</p>
+                                </div>
+                            </article>
+                            <article class="archive-preview-slide" hidden>
+                                <img src="/investigations/photos/hmp-ashwell-preview.webp" width="480" height="360"
+                                    loading="lazy" decoding="async" alt="Entrance to the former HMP Ashwell prison">
+                                <div class="archive-preview-copy">
+                                    <h3><a href="/media-archive/#films">Inside HMP Ashwell</a></h3>
+                                    <p>Watch the investigation film</p>
+                                </div>
+                            </article>
+                            <article class="archive-preview-slide" hidden>
+                                <img src="/events/parameet-2027/poster-640.webp" width="480" height="360"
+                                    loading="lazy" decoding="async" alt="ParaMeet 2027 poster">
+                                <div class="archive-preview-copy">
+                                    <h3><a href="/media-archive/#records">ParaMeet 2027</a></h3>
+                                    <p>See the original event poster</p>
+                                </div>
+                            </article>
+                            <article class="archive-preview-slide" hidden>
+                                <img src="/investigations/photos/red-brick-exterior-480.webp" width="480" height="360"
+                                    loading="lazy" decoding="async" alt="A red-brick building with tiled roofs and a covered entrance behind bare tree branches">
+                                <div class="archive-preview-copy">
+                                    <h3><a href="/media-archive/#photographs">Beelitz-Heilstätten</a></h3>
+                                    <p>Photograph 2 of 12</p>
+                                </div>
+                            </article>
+                            <article class="archive-preview-slide" hidden>
+                                <img src="/investigations/photos/arched-windows-480.webp" width="480" height="360"
+                                    loading="lazy" decoding="async" alt="Bare trees reflected in tall arched windows, photographed from below">
+                                <div class="archive-preview-copy">
+                                    <h3><a href="/media-archive/#photographs">Beelitz-Heilstätten</a></h3>
+                                    <p>Photograph 3 of 12</p>
+                                </div>
+                            </article>
+                            <article class="archive-preview-slide" hidden>
+                                <img src="/investigations/photos/essex-paranormal-sticker-480.webp" width="480" height="360"
+                                    loading="lazy" decoding="async" alt="An Essex Paranormal sticker on a metal drainpipe against a brick wall">
+                                <div class="archive-preview-copy">
+                                    <h3><a href="/media-archive/#photographs">Beelitz-Heilstätten</a></h3>
+                                    <p>Photograph 4 of 12</p>
+                                </div>
+                            </article>
+                            <article class="archive-preview-slide" hidden>
+                                <img src="/investigations/photos/beelitz-heilstaetten-sign-480.webp" width="480" height="360"
+                                    loading="lazy" decoding="async" alt="A sign reading Beelitz-Heilstätten beneath a cloudy sky">
+                                <div class="archive-preview-copy">
+                                    <h3><a href="/media-archive/#photographs">Beelitz-Heilstätten</a></h3>
+                                    <p>Photograph 5 of 12</p>
+                                </div>
+                            </article>
+                            <article class="archive-preview-slide" hidden>
+                                <img src="/investigations/photos/weathered-gatepost-480.webp" width="480" height="360"
+                                    loading="lazy" decoding="async" alt="A weathered iron gatepost in front of a brick building">
+                                <div class="archive-preview-copy">
+                                    <h3><a href="/media-archive/#photographs">Beelitz-Heilstätten</a></h3>
+                                    <p>Photograph 6 of 12</p>
+                                </div>
+                            </article>
+                            <article class="archive-preview-slide" hidden>
+                                <img src="/investigations/photos/ruined-arched-facade-480.webp" width="480" height="360"
+                                    loading="lazy" decoding="async" alt="A ruined brick building with an arch and exposed roof timbers behind trees">
+                                <div class="archive-preview-copy">
+                                    <h3><a href="/media-archive/#photographs">Beelitz-Heilstätten</a></h3>
+                                    <p>Photograph 7 of 12</p>
+                                </div>
+                            </article>
+                            <article class="archive-preview-slide" hidden>
+                                <img src="/investigations/photos/brick-ruin-among-trees-480.webp" width="480" height="360"
+                                    loading="lazy" decoding="async" alt="A brick building with empty window openings surrounded by dense undergrowth">
+                                <div class="archive-preview-copy">
+                                    <h3><a href="/media-archive/#photographs">Beelitz-Heilstätten</a></h3>
+                                    <p>Photograph 8 of 12</p>
+                                </div>
+                            </article>
+                            <article class="archive-preview-slide" hidden>
+                                <img src="/investigations/photos/curved-tiled-ceiling-480.webp" width="480" height="360"
+                                    loading="lazy" decoding="async" alt="A curved tiled ceiling seen through a weathered window frame">
+                                <div class="archive-preview-copy">
+                                    <h3><a href="/media-archive/#photographs">Beelitz-Heilstätten</a></h3>
+                                    <p>Photograph 9 of 12</p>
+                                </div>
+                            </article>
+                            <article class="archive-preview-slide" hidden>
+                                <img src="/investigations/photos/rounded-brick-facade-480.webp" width="480" height="360"
+                                    loading="lazy" decoding="async" alt="A rounded brick facade with damaged windows behind a wire fence">
+                                <div class="archive-preview-copy">
+                                    <h3><a href="/media-archive/#photographs">Beelitz-Heilstätten</a></h3>
+                                    <p>Photograph 10 of 12</p>
+                                </div>
+                            </article>
+                            <article class="archive-preview-slide" hidden>
+                                <img src="/investigations/photos/carved-doorway-480.webp" width="480" height="360"
+                                    loading="lazy" decoding="async" alt="Carved stonework beside a weathered doorway leading to a dark staircase">
+                                <div class="archive-preview-copy">
+                                    <h3><a href="/media-archive/#photographs">Beelitz-Heilstätten</a></h3>
+                                    <p>Photograph 11 of 12</p>
+                                </div>
+                            </article>
+                            <article class="archive-preview-slide" hidden>
+                                <img src="/investigations/photos/stairwell-entrance-480.webp" width="480" height="360"
+                                    loading="lazy" decoding="async" alt="A straight-on view of a peeling doorway framing a staircase and tiled floor">
+                                <div class="archive-preview-copy">
+                                    <h3><a href="/media-archive/#photographs">Beelitz-Heilstätten</a></h3>
+                                    <p>Photograph 12 of 12</p>
+                                </div>
+                            </article>
+                            <article class="archive-preview-slide" hidden>
+                                <img src="/media-archive/grain-battery-03-preview.webp" width="480" height="360"
+                                    loading="lazy" decoding="async" alt="Grain Battery Tower archive photograph 03">
+                                <div class="archive-preview-copy">
+                                    <h3><a href="/media-archive/#photographs">Grain Battery Tower</a></h3>
+                                    <p>Photograph 2 of 6</p>
+                                </div>
+                            </article>
+                            <article class="archive-preview-slide" hidden>
+                                <img src="/media-archive/grain-battery-06-preview.webp" width="480" height="360"
+                                    loading="lazy" decoding="async" alt="Grain Battery Tower archive photograph 06">
+                                <div class="archive-preview-copy">
+                                    <h3><a href="/media-archive/#photographs">Grain Battery Tower</a></h3>
+                                    <p>Photograph 3 of 6</p>
+                                </div>
+                            </article>
+                            <article class="archive-preview-slide" hidden>
+                                <img src="/media-archive/grain-battery-10-preview.webp" width="480" height="360"
+                                    loading="lazy" decoding="async" alt="Grain Battery Tower archive photograph 10">
+                                <div class="archive-preview-copy">
+                                    <h3><a href="/media-archive/#photographs">Grain Battery Tower</a></h3>
+                                    <p>Photograph 4 of 6</p>
+                                </div>
+                            </article>
+                            <article class="archive-preview-slide" hidden>
+                                <img src="/media-archive/grain-battery-17-preview.webp" width="480" height="360"
+                                    loading="lazy" decoding="async" alt="Grain Battery Tower archive photograph 17">
+                                <div class="archive-preview-copy">
+                                    <h3><a href="/media-archive/#photographs">Grain Battery Tower</a></h3>
+                                    <p>Photograph 5 of 6</p>
+                                </div>
+                            </article>
+                            <article class="archive-preview-slide" hidden>
+                                <img src="/media-archive/grain-battery-24-preview.webp" width="480" height="360"
+                                    loading="lazy" decoding="async" alt="Grain Battery Tower archive photograph 24">
+                                <div class="archive-preview-copy">
+                                    <h3><a href="/media-archive/#photographs">Grain Battery Tower</a></h3>
+                                    <p>Photograph 6 of 6</p>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="archive-preview-controls" hidden>
+                            <button type="button" data-archive-prev aria-label="Previous media preview">←</button>
+                            <button type="button" data-archive-next aria-label="Next media preview">→</button>
+                            <span class="archive-preview-position" data-archive-position aria-hidden="true"></span>
+                            <button type="button" data-archive-play>Pause slideshow</button>
+                        </div>
+                    </div>
+
+                    <a href="/media-archive/" class="button button-secondary gallery-archive-link">
+                        Explore the Media Archive <span aria-hidden="true">→</span>
+                    </a>
                 </div>
             </div>
         </section>
@@ -1922,6 +2285,7 @@
                     <a href="#gallery">GALLERY</a>
                     <a href="#community">JOIN US / FORUM</a>
                     <a href="#contact">CONTACT</a>
+                    <a href="/shop/">SHOP &amp; BOOKINGS</a>
                 </div>
 
                 <!-- INVESTIGATIONS -->
@@ -1957,7 +2321,7 @@
                 <span>HONEST • REAL • UNBIASED</span>
             </div>
         </div>
-    </footer>
+</footer>
 
     <!-- CINEMATIC INTRO ENGINE -->
 
@@ -2137,6 +2501,7 @@
 
     <script src="/script.js" defer></script>
     <script src="/public-content.js" defer></script>
+    <script src="/investigations/archive-preview.js" defer></script>
 
 </body>
 </html>

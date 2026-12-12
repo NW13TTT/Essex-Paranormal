@@ -3,6 +3,7 @@
   "name": "essex-paranormal",
   "main": "./worker.js",
   "compatibility_date": "2026-09-02",
+  "build": { "command": "python3 scripts/prepare-book-media.py" },
   "assets": {
     "directory": "./public",
     "binding": "ASSETS"
